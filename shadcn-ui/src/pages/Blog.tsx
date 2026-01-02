@@ -78,7 +78,7 @@ export default function BlogPage() {
               <p className="text-sm">Add and publish blog posts from the admin dashboard to see them here.</p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
               {posts.map((post) => (
                 <Link key={post.id} to={`/blog/${post.slug}`}>
                   <Card className="bg-slate-900 border-slate-800 hover:border-blue-500 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20 hover:-translate-y-2 overflow-hidden group h-full">
