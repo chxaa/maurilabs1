@@ -1,22 +1,40 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer className="bg-slate-900 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Brand */}
+          {/* Company Info */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">W</span>
-              </div>
+            <Link to="/" className="flex items-center space-x-2">
+              <img 
+                src="/workspace/uploads/32187082-6c05-4c6c-9a57-a36d5352f8bc.png" 
+                alt="MauriLabs Logo" 
+                className="h-10 w-auto object-contain"
+              />
               <span className="text-xl font-bold text-white">MauriLabs</span>
-            </div>
+            </Link>
             <p className="text-slate-400 text-sm">
-              Professional websites built fast with modern design. Helping businesses grow online.
+              Creating professional websites that help businesses grow and succeed online.
             </p>
+            <div className="flex space-x-4">
+              <a href="#" className="text-slate-400 hover:text-blue-400 transition-colors">
+                <Facebook className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-slate-400 hover:text-blue-400 transition-colors">
+                <Twitter className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-slate-400 hover:text-blue-400 transition-colors">
+                <Instagram className="w-5 h-5" />
+              </a>
+              <a href="#" className="text-slate-400 hover:text-blue-400 transition-colors">
+                <Linkedin className="w-5 h-5" />
+              </a>
+            </div>
           </div>
 
           {/* Quick Links */}
@@ -24,23 +42,28 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/" className="text-slate-400 hover:text-blue-400 text-sm transition-colors">
+                <Link to="/" className="text-slate-400 hover:text-blue-400 transition-colors text-sm">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="text-slate-400 hover:text-blue-400 text-sm transition-colors">
+                <Link to="/services" className="text-slate-400 hover:text-blue-400 transition-colors text-sm">
                   Services
                 </Link>
               </li>
               <li>
-                <Link to="/portfolio" className="text-slate-400 hover:text-blue-400 text-sm transition-colors">
+                <Link to="/portfolio" className="text-slate-400 hover:text-blue-400 transition-colors text-sm">
                   Portfolio
                 </Link>
               </li>
               <li>
-                <Link to="/blog" className="text-slate-400 hover:text-blue-400 text-sm transition-colors">
-                  Blog
+                <Link to="/about" className="text-slate-400 hover:text-blue-400 transition-colors text-sm">
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link to="/pricing" className="text-slate-400 hover:text-blue-400 transition-colors text-sm">
+                  Pricing
                 </Link>
               </li>
             </ul>
@@ -54,32 +77,33 @@ export default function Footer() {
               <li className="text-slate-400 text-sm">Business Websites</li>
               <li className="text-slate-400 text-sm">E-commerce</li>
               <li className="text-slate-400 text-sm">Landing Pages</li>
+              <li className="text-slate-400 text-sm">Maintenance</li>
             </ul>
           </div>
 
-          {/* Contact */}
+          {/* Contact Info */}
           <div>
-            <h3 className="text-white font-semibold mb-4">Contact Us</h3>
+            <h3 className="text-white font-semibold mb-4">Contact</h3>
             <ul className="space-y-3">
-              <li className="flex items-center space-x-2 text-slate-400 text-sm">
-                <Phone className="w-4 h-4 text-blue-400" />
-                <a href="tel:+23059167630" className="hover:text-blue-400 transition-colors">
-                  +230 59167630
-                </a>
+              <li className="flex items-start gap-2 text-slate-400 text-sm">
+                <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <span>info@maurilabs.com</span>
               </li>
-              <li className="flex items-center space-x-2 text-slate-400 text-sm">
-                <Mail className="w-4 h-4 text-blue-400" />
-                <a href="mailto:chagen.moorghen01@gmail.com" className="hover:text-blue-400 transition-colors break-all">
-                  chagen.moorghen01@gmail.com
-                </a>
+              <li className="flex items-start gap-2 text-slate-400 text-sm">
+                <Phone className="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <span>+1 (555) 123-4567</span>
+              </li>
+              <li className="flex items-start gap-2 text-slate-400 text-sm">
+                <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <span>123 Business St, Suite 100<br />City, State 12345</span>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-slate-800 text-center">
+        <div className="border-t border-slate-800 mt-8 pt-8 text-center">
           <p className="text-slate-400 text-sm">
-            © {new Date().getFullYear()} MauriLabs Agency. All rights reserved.
+            © {currentYear} MauriLabs. All rights reserved.
           </p>
         </div>
       </div>
