@@ -25,7 +25,7 @@ export default function Header() {
             <img 
               src="/images/maurilabs-logo.png" 
               alt="MauriLabs Logo" 
-              className="h-10 w-auto object-contain"
+              className="h-14 w-auto object-contain"
             />
             <span className="text-xl font-bold text-white">MauriLabs</span>
           </Link>
