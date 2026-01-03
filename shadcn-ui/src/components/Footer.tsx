@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -87,15 +87,15 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-slate-400 text-sm">
                 <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>info@maurilabs.com</span>
+                <a href="mailto:chagen.moorghen01@gmail.com" className="hover:text-blue-400 transition-colors">
+                  chagen.moorghen01@gmail.com
+                </a>
               </li>
               <li className="flex items-start gap-2 text-slate-400 text-sm">
                 <Phone className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>+1 (555) 123-4567</span>
-              </li>
-              <li className="flex items-start gap-2 text-slate-400 text-sm">
-                <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>123 Business St, Suite 100<br />City, State 12345</span>
+                <a href="tel:+23059167630" className="hover:text-blue-400 transition-colors">
+                  +230 59167630
+                </a>
               </li>
             </ul>
           </div>
