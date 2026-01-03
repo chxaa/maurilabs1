@@ -59,7 +59,7 @@ export default function ServicesPage() {
   const faqs = [
     {
       question: 'How long does it take to build a website?',
-      answer: 'A basic website typically takes 1-2 weeks, while more complex projects with custom features can take 3-6 weeks. The timeline depends on the scope of your project, content readiness, and feedback cycles.'
+      answer: 'A basic website typically takes 1-2 days, while more complex projects with custom features can take 3-4 days. The timeline depends on the scope of your project, content readiness, and feedback cycles.'
     },
     {
       question: 'What do I need to provide to get started?',
