@@ -12,7 +12,7 @@ export default function Footer() {
               <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-lg">W</span>
               </div>
-              <span className="text-xl font-bold text-white">WebDesign</span>
+              <span className="text-xl font-bold text-white">MauriLabs</span>
             </div>
             <p className="text-slate-400 text-sm">
               Professional websites built fast with modern design. Helping businesses grow online.
@@ -79,7 +79,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-slate-800 text-center">
           <p className="text-slate-400 text-sm">
-            © {new Date().getFullYear()} WebDesign Agency. All rights reserved.
+            © {new Date().getFullYear()} MauriLabs Agency. All rights reserved.
           </p>
         </div>
       </div>

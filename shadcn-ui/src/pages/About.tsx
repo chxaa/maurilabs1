@@ -50,7 +50,7 @@ export default function AboutPage() {
                 Our Mission
               </h2>
               <p className="text-lg text-slate-300 mb-6">
-                At WebDesign Agency, we believe every business deserves a professional online presence. Our mission is to make high-quality web design accessible, affordable, and effective for businesses of all sizes.
+                At MauriLabs, we believe every business deserves a professional online presence. Our mission is to make high-quality web design accessible, affordable, and effective for businesses of all sizes.
               </p>
               <p className="text-lg text-slate-300 mb-6">
                 We combine modern design principles with reliable technology to create websites that not only look stunning but also drive real business results. Speed, quality, and professionalism are at the core of everything we do.

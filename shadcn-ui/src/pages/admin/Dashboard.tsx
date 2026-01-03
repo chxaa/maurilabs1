@@ -39,7 +39,7 @@ export default function AdminDashboard() {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-white">Admin Dashboard</h1>
-                <p className="text-xs text-slate-400">WebDesign Agency</p>
+                <p className="text-xs text-slate-400">MauriLabs</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
