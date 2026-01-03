@@ -84,8 +84,8 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-slate-400 text-sm">
                 <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <a href="mailto:chagen.moorghen01@gmail.com" className="hover:text-blue-400 transition-colors">
-                  chagen.moorghen01@gmail.com
+                <a href="mailto:contact@maurilabs.com" className="hover:text-blue-400 transition-colors">
+                  contact@maurilabs.com
                 </a>
               </li>
               <li className="flex items-start gap-2 text-slate-400 text-sm">

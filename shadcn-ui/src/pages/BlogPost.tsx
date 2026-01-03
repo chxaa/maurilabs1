@@ -104,7 +104,7 @@ export default function BlogPostPage() {
               {calculateReadTime(post.content)} min read
             </span>
           </div>
-          <p className="text-slate-400 mt-4">By {post.author}</p>
+          <p className="text-slate-400 mt-4">{post.author}</p>
         </div>
       </section>
 
