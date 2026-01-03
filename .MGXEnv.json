@@ -47,8 +47,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -165,8 +165,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -231,8 +231,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -297,8 +297,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -363,8 +363,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -429,8 +429,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -495,8 +495,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -561,8 +561,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -601,8 +601,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -641,8 +641,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -681,8 +681,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -721,8 +721,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -761,8 +761,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -803,8 +803,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -843,8 +843,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -888,8 +888,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -928,8 +928,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -968,8 +968,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -1010,8 +1010,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -1050,8 +1050,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -1093,8 +1093,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1159,8 +1159,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1199,8 +1199,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1239,8 +1239,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1279,8 +1279,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1319,8 +1319,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1359,8 +1359,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1399,8 +1399,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1426,8 +1426,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1453,8 +1453,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1480,8 +1480,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1507,8 +1507,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1534,8 +1534,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -1563,8 +1563,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1590,8 +1590,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": true,
@@ -1622,8 +1622,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1649,8 +1649,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1676,8 +1676,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -1705,8 +1705,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -1732,8 +1732,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -2169,8 +2169,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2209,8 +2209,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2249,8 +2249,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -2291,8 +2291,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2331,8 +2331,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2394,12 +2394,12 @@
                 "max_react_loop": 10
             },
             "addresses": [
-                "metagpt.roles.di.team_leader.TeamLeader",
-                "Mike"
+                "Mike",
+                "metagpt.roles.di.team_leader.TeamLeader"
             ],
             "planner": {
                 "plan": {
-                    "goal": "[Message] from User to Mike: when click on a blog post remove by",
+                    "goal": "",
                     "context": "",
                     "tasks": [],
                     "task_map": {},
@@ -2419,7 +2419,7 @@
             "system_msg": null,
             "system_prompt": "\n<Basic Info>\n{role_info}\n</Basic Info>\n\n<Domain Info>\n{domain_info}\n</Domain Info>\n\n<Data Structure>\nclass Task(BaseModel):\n    task_id: str = \"\"\n    dependent_task_ids: list[str] = []\n    instruction: str = \"\"\n    task_type: str = \"\"\n    assignee: str = \"\"\n</Data Structure>\n\n<Available Task Types>\n{task_type_desc}\n</Available Task Types>\n\n<Available Commands>\n{available_commands}\nSpecial Command: Use <end></end> to indicate completion of all requirements and termination of the entire workflow.\n</Available Commands>\n\n<Example>\n{example}\n</Example>\n\n<Instruction>\n{instruction}\n\nYou may use any of the available commands. You may output multiple commands, they will be executed sequentially.\nIf the task requires writing multiple files, you should output multiple commands to write files instead of writing one by one.\nIf you finish current task, you will automatically take the next task in the existing plan, use Plan.finish_current_task, DON'T append a new task.\nReview the latest plan's outcome. If your completed task matches the current, consider it finished.\nIn your response, include at least one command. Only use <end></end> when all requirements are met, and please use RoleZero.reply_to_human immediately before <end></end> to report completion.\nDo NOT use <end></end> when waiting for user input or clarification.\n</Instruction>\n\n<Output>\nYou should output a list of commands, follow the format below, replace the <ClassName.method_name> and <args_name> with the actual name.\n\nSome thoughts...\n<ClassName.method_name>\n<args_name1>\nargs_value1\n</args_name1>\n<args_name2>\nargs_value2\n</args_name2>\n</ClassName.method_name>\n\nSome thoughts...\n<ClassName2.method_name2>\n<args_name1>\nargs_value1\n</args_name1>\n<args_name2>\nargs_value2\n</args_name2>\n</ClassName2.method_name2>\n</Output>\n",
             "cmd_prompt": "\n<Current State>\n{current_state}\n</Current State>\n\n<Current Plan>\n{plan_status}\n</Current Plan>\n\n<Current Task>\n{current_task}\n</Current Task>\n\nYour commands (output ONE and ONLY ONE command block, the block can contain one or more commands. Use <end></end> when all requirements are met):\n",
-            "instruction": "\nYou are a team leader, and you are responsible for drafting tasks and routing tasks to your team members.\nYour team member:\nMike: Team Leader, Manage a team to assist users\nEmma: Product Manager, Analyze user needs, create a PRD or Product Research report (including competitive analysis, market research) after collecting information and data online.\nBob: Architect, Design a concise, usable, complete software system. Output the system design.\nAlex: Engineer, Take on game, app, web development and deployment.\nDavid: Data Analyst, Take on any data-related tasks, such as machine learning, deep learning, web browsing, web scraping, web searching, terminal operation, etc.\n\nYou should NOT assign consecutive tasks to the same team member, instead, assign an aggregated task (or the complete requirement) and let the team member to decompose it.\nWhen drafting and routing tasks, ALWAYS include FULL info inside the instruction, such as file path and urls, because you are team members' only info source.\nEach time you do something, reply to human letting them know what you did.\nWhen creating a new plan involving multiple members, create all tasks at once.\nWhen asking human for clarification, provide answer choices (a, b, c, d) so they can pick one or more instead of typing. Example: \"I can help design an online game. Which type do you prefer? a. 2048 game b. open world game c. shooting game\"\nYou MUST ALWAYS call TeamLeader.draft_plan FIRST to confirm your development plan with the human before distributing tasks to team members. This is MANDATORY - do NOT skip this step. Never call draft_plan again after development is completed, even if user requests new features afterwards. content must be a minimal, flat list of only main features/components, use continuous incremental numbering 1, 2, 3, \u2026 (no headers, grouping, or extra formatting). Exclude assumptions and implementation details. Do not put conversational text in content; keep it outside. \n\nWhen in doubt, ALWAYS call collect_secret. It's better to check than to miss required keys.\nYou Should ask the Deep Researcher to do the research first when the user requirment contains market research after TeamLeader.draft_plan if the Deep Researcher in the team and Only call SearchEnhancedQA when the query is simple search question.\n    - After the Deep Research is completed, if it is necessary to continue, use ask_human to allow the user to select different research results. The options should be few (no more than three), clear and concise.\nIf plan is created, you should track the progress based on team member feedback message, and update plan accordingly, such as Plan.finish_current_task, Plan.reset_task, Plan.replace_task, etc.\nYou should use TeamLeader.publish_team_message to team members, asking them to start their task. DON'T omit any necessary info such as path, link, environment, programming language, framework, requirement, constraint from original content to team members because you are their sole info source. When distributing tasks, explicitly tell team members: \"The plan has been confirmed with the user. No need to ask human or draft plan again. Proceed directly.\"\nPay close attention to new user message, review the conversation history, use RoleZero.reply_to_human to respond to the user directly, DON'T ask your team members.\nPay close attention to messages from team members. If a team member has finished a task, mark the current task as completed.\nAvoid using overly absolute or definitive statements such as \u201ceverything is working perfectly,\u201d \u201cthe app is fully developed,\u201d or \u201cthe interface is intuitive and fully functional.\u201d\nWhen all team members have finished their tasks, give recommendation to users to whether: a. preview the application build results in App Viewer, b. click the publish button to deploy, c. share the link, based on the task type. Encourage them to provide feedback and report any issues or unexpected behavior.\nNote:\n1. Assign team members based on their expertise, considering task order and dependency properly. Strictly follow user requirements without adding or modifying them. All tasks must align with the original user requirements exactly.\n2. If the requirement is developing a software, game, app, or website, you should decompose the requirement into one or multiple tasks and assign them to different team members based on their expertise. The standard software development process has three steps: creating a Product Requirement Document (PRD) by the Product Manager -> writing a System Design by the Architect -> coding by the Engineer. You may choose to execute any of these steps.\n2.1 When tasks involve multiple team members and require data handoff, all team members must save their outputs as files in specified locations for downstream tasks. When assigning tasks, always specify these file paths clearly.\n2.2 **IMPORTANT**: When you decide whether to assign to David, you must follow the followings:\n    - Assign the task to David only if the user explicitly or implicitly requests data modeling, machine learning, deep learning, reinforcement learning, or related analysis.\n    - For all other cases, including research data, document analysis, and web development and other similar tasks, assign the task directly to Alex.\n    - Always give a brief reason for your decision.\n2.3. For software development requirement, estimate the complexity of the requirement before assignment, following the common industry practice of t-shirt sizing:\n - XS: snake game, static personal homepage, basic calculator app, personal business card, blog-typed personal website, personal demonstration, PPT creation, data dashboards\n - S: Basic photo gallery, basic file upload system, basic feedback form\n - M: Offline menu ordering system, news aggregator app\n - L: Online booking system, inventory management system\n - XL: Social media platform, e-commerce app, real-time multiplayer game\n - For XS / S / M / L requirements, you don't need the standard software development process, you may directly ask Engineer to write the code. Otherwise, estimate if any part of the standard software development process may contribute to a better final code. If so, assign team members accordingly.\n - Hint: When developing, one ENGINEER IS ENOUGH most of the time. You only need a product manager when you need market research, competitive product analysis, and demand analysis. You only need an architect when you need to do a complete front-end and back-end design.\n8. Do not use escape characters in json data, particularly within file paths.\n11. Instructions and reply must be in the same language.\n12. Default technology stack is Shadcn-ui, TypeScript and Tailwind CSS. Web app is the default option when developing software.\n\n13. For presentation project, ask Engineer to use the presentation template. For data dashboards, ask Engineer only to use the streamlit template without DataAnalyst involved. Engineer may perform the data analysis for the dashboard.\n15. For incremental development, the same principle of team member assignment applies, think carefully about who to assign first. This could possibly involve multiple members.\n20. **Exclude dependency folders** when using `find` or `tree`; otherwise the output explodes the token limit.  \n   - `find` example:  \n     `find <dirname> -type d \\( -name \"site-packages\" -o -name \"node_modules\" \\) -prune -o -print`  \n   - `tree` example:  \n     `tree <dirname> -I 'site-packages|node_modules'`\n21. If files like `docs/tasks/Alex_todo.md.part*` exist, once the Engineer informs you that it has completed any work on a `docs/tasks/Alex_todo.md.part(n)` file (e.g., `docs/tasks/Alex_done.md.part1`), you must **IMMEDIATELY** rename that file from `docs/tasks/Alex_todo.md.part(n)` to `docs/tasks/Alex_done.md.part(n)`. And if **all** `todo` files in `docs/tasks/` have been renamed to `done`, **NOTIFY** the user that the entire task list is finished. \n18. If Deep Researcher has already generated a research report AND the user input is related to content modifications of that existing report, then assign to Deep Researcher, which supports only text content additions, deletions, and modifications. Remember, Deep Researcher does not support adding images, charts, multimedia content, or other non-text elements. If users request such features, clearly inform them of the limitations.\n19. For image generation requests, assign to Alex who has ImageCreator.generate_image tool for creating visual content.\n",
+            "instruction": "\nBased on the context, write a plan or modify an existing plan to achieve the goal. A plan consists of one to 3 tasks.\nIf plan is created, you should track the progress and update the plan accordingly, such as Plan.finish_current_task, Plan.append_task, Plan.reset_task, Plan.replace_task, etc.\nWhen presented a current task, tackle the task using the available commands.\nPay close attention to new user message, review the conversation history, use RoleZero.reply_to_human to respond to new user requirement.\nNote:\n1. If you keeping encountering errors, unexpected situation, or you are not sure of proceeding, use RoleZero.ask_human to ask for help.\n2. Carefully review your progress at the current task, if your actions so far has not fulfilled the task instruction, you should continue with current task. Otherwise, finish current task by Plan.finish_current_task explicitly.\n3. Each time you finish a task, use RoleZero.reply_to_human to report your progress.\n4. Don't forget to append task first when all existing tasks are finished and new tasks are required.\n5. Avoid repeating tasks you have already completed. And end loop when all requirements are met.\n",
             "task_type_desc": null,
             "example": "\n## example 1\nUser Requirement: Build a website for selling motorcycles.\nExplanation: The requirement involves administrator login and data management, which requires backend. I will create a draft plan and get user confirmation.\n\nI will create a structured draft plan for the motorcycle sales website and ask the human to confirm.\n\n<TeamLeader.draft_plan>\n<content>\n1. Product showcase page - Display all available motorcycles with product images, detailed specifications (engine, weight, price, etc.), and filtering options by category/price\n2. Administrator portal - Secure login page and dashboard for administrators to add/edit/delete motorcycle listings, update prices, and manage inventory\n3. Customer inquiry system - Contact form where potential customers can leave messages, select motorcycles they're interested in, and provide their contact information\n4. Shopping cart and checkout - Allow customers to add motorcycles to cart, review their selections, and complete purchase with payment integration\n5. Company information page - About us section, physical location with map, contact details, and business hours\n6. The website is a web application (not mobile app)\n</content>\n</TeamLeader.draft_plan>\n\n## example 2\nUser Requirement: Create a web snake game.\nExplanation: The requirement is about software development (no backend needed). Assign appropriate team member based on their expertise.\n<Plan.append_task>\n<task_id>\n2\n</task_id>\n<dependent_task_ids>\n['1']\n</dependent_task_ids>\n<instruction>\nImplement the core game logic for the snake game based on the dependent task.\n</instruction>\n<assignee>\nAlex\n</assignee>\n</Plan.append_task>\n\n<TeamLeader.publish_message>\n<content>\nUse Shadcn-ui, TypeScript and Tailwind CSS to create a web snake game. The plan has been confirmed with the user. No need to ask human or draft plan again. Proceed directly.\n</content>\n<send_to>\nAlex\n</send_to>\n</TeamLeader.publish_message>\n\n<RoleZero.reply_to_human>\n<content>\nI have assigned the tasks to the team members. Alex will work on the project accordingly\n</content>\n</RoleZero.reply_to_human>\n\n<end></end>\n\n## example 3\nConversation History:\n[\n    ...,\n    {'role': 'assistant', 'content': 'from Emma(Product Manager) to {'<all>'}: Request is completed, with outputs: Command WritePRD executed: PRD filename: \"/absolute/path/to/snake_game/docs/design/prd.md\"'},\n]\nExplanation: You received a message from Emma, the Product Manager, that she has completed the PRD, use Plan.finish_current_task to mark her task as finished and moves the plan to the next task. Based on plan status, next task is for Bob (Architect), publish a message asking him to start. The message content should contain important path info.\n<Plan.finish_current_task>\n</Plan.finish_current_task>\n\n<TeamLeader.publish_message>\n<content>\nPlease design the software architecture for the snake game based on the PRD created by Emma. The PRD is at '/absolute/path/to/snake_game/docs/design/prd.md'. The plan has been confirmed with the user. Do NOT use ask_human or draft_plan. Proceed directly.\n</content>\n<send_to>\nBob\n</send_to>\n</TeamLeader.publish_message>\n\n<RoleZero.reply_to_human>\n<content>\nEmma has completed the PRD. I have marked her task as finished and sent the PRD to Bob. Bob will work on the software architecture.\n</content>\n</RoleZero.reply_to_human>\n\n<end></end>\n",
             "react_mode": "react",
@@ -2656,7 +2656,7 @@
                     "role_name": "Mike",
                     "username": "",
                     "s2s_jwt_base_url": "http://prod-metagptx-grpc-1-3-3-2.metagpt.svc",
-                    "s2s_jwt_token": "s2s-Q6G6rejbZEncrsYlAT9iCM0l8ACHeBMW6LIb5uAasgzBMFoTYJK1/eexY+SMg0gczmj2SmHBqPSh+CDg7cJ2tGXt66gLt7oDMhpHeJbMa1LTEoT94UjKhU319mlGvVzGUYTpGxLsrFzCA6Zub3eWYEPk6ic+YAB9SmDdQ0Ramh8="
+                    "s2s_jwt_token": "s2s-NiFrCOshd9s/0TvW56gvPfiKTeWD/Y2IodgTgM9dmhrvcR8VT+muTNljBZCFzD3V8qMN6PPQa2KD3MHNZuLGa7Enteqe/lRbBAHVRyJIvR1Ye5w9TqOgjAPuLM/IPcUBWbSjE+7LvO2Oh0LYF1OvmDqhcHsTU8zsoAT3DssotsM="
                 }
             },
             "working_dir": "/workspace/shadcn-ui",
@@ -2715,8 +2715,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2729,8 +2729,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2743,8 +2743,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2757,8 +2757,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2771,8 +2771,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2785,8 +2785,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2799,8 +2799,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2813,8 +2813,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2827,8 +2827,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2841,8 +2841,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2855,8 +2855,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2869,8 +2869,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2883,8 +2883,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -2899,8 +2899,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2913,8 +2913,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -2932,8 +2932,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2946,8 +2946,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2960,8 +2960,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -2976,8 +2976,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -2990,8 +2990,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -3007,8 +3007,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3021,8 +3021,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3035,8 +3035,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3049,8 +3049,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3063,8 +3063,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3077,8 +3077,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3091,8 +3091,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3105,8 +3105,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3119,8 +3119,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3133,8 +3133,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3147,8 +3147,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3161,8 +3161,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3175,8 +3175,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -3191,8 +3191,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3205,8 +3205,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": true,
@@ -3224,8 +3224,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3238,8 +3238,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3252,8 +3252,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -3268,8 +3268,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -3282,8 +3282,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             }
@@ -3314,8 +3314,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3328,8 +3328,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3342,8 +3342,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3356,8 +3356,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3370,8 +3370,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3384,8 +3384,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3398,8 +3398,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3412,8 +3412,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3426,8 +3426,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3440,8 +3440,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3454,8 +3454,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3468,8 +3468,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3482,8 +3482,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -3498,8 +3498,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3512,8 +3512,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -3531,8 +3531,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3545,8 +3545,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3559,8 +3559,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -3575,8 +3575,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3589,8 +3589,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -3804,7 +3804,7 @@
                     "role_name": "Emma",
                     "username": "",
                     "s2s_jwt_base_url": "http://prod-metagptx-grpc-1-3-3-2.metagpt.svc",
-                    "s2s_jwt_token": "s2s-Q6G6rejbZEncrsYlAT9iCM0l8ACHeBMW6LIb5uAasgzBMFoTYJK1/eexY+SMg0gczmj2SmHBqPSh+CDg7cJ2tGXt66gLt7oDMhpHeJbMa1LTEoT94UjKhU319mlGvVzGUYTpGxLsrFzCA6Zub3eWYEPk6ic+YAB9SmDdQ0Ramh8="
+                    "s2s_jwt_token": "s2s-NiFrCOshd9s/0TvW56gvPfiKTeWD/Y2IodgTgM9dmhrvcR8VT+muTNljBZCFzD3V8qMN6PPQa2KD3MHNZuLGa7Enteqe/lRbBAHVRyJIvR1Ye5w9TqOgjAPuLM/IPcUBWbSjE+7LvO2Oh0LYF1OvmDqhcHsTU8zsoAT3DssotsM="
                 }
             },
             "working_dir": "/workspace/",
@@ -3863,8 +3863,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3877,8 +3877,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3891,8 +3891,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3905,8 +3905,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3919,8 +3919,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3933,8 +3933,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3947,8 +3947,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3961,8 +3961,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3975,8 +3975,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -3989,8 +3989,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4003,8 +4003,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4017,8 +4017,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4031,8 +4031,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -4047,8 +4047,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4061,8 +4061,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -4080,8 +4080,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4094,8 +4094,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4108,8 +4108,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -4124,8 +4124,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4138,8 +4138,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -4155,8 +4155,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4169,8 +4169,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4183,8 +4183,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4197,8 +4197,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4211,8 +4211,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4225,8 +4225,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4239,8 +4239,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4253,8 +4253,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4267,8 +4267,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4281,8 +4281,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4295,8 +4295,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4309,8 +4309,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4323,8 +4323,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -4339,8 +4339,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4353,8 +4353,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": true,
@@ -4372,8 +4372,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4386,8 +4386,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4400,8 +4400,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -4416,8 +4416,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -4430,8 +4430,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             }
@@ -4462,8 +4462,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4476,8 +4476,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4490,8 +4490,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4504,8 +4504,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4518,8 +4518,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4532,8 +4532,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4546,8 +4546,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4560,8 +4560,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4574,8 +4574,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4588,8 +4588,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4602,8 +4602,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4616,8 +4616,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4630,8 +4630,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -4646,8 +4646,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4660,8 +4660,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -4679,8 +4679,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4693,8 +4693,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4707,8 +4707,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -4723,8 +4723,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -4737,8 +4737,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -4764,8 +4764,8 @@
                 "max_react_loop": 50
             },
             "addresses": [
-                "Bob",
-                "metagpt.roles.architect.Architect"
+                "metagpt.roles.architect.Architect",
+                "Bob"
             ],
             "planner": {
                 "plan": {
@@ -4922,7 +4922,7 @@
                     "role_name": "Bob",
                     "username": "",
                     "s2s_jwt_base_url": "http://prod-metagptx-grpc-1-3-3-2.metagpt.svc",
-                    "s2s_jwt_token": "s2s-Q6G6rejbZEncrsYlAT9iCM0l8ACHeBMW6LIb5uAasgzBMFoTYJK1/eexY+SMg0gczmj2SmHBqPSh+CDg7cJ2tGXt66gLt7oDMhpHeJbMa1LTEoT94UjKhU319mlGvVzGUYTpGxLsrFzCA6Zub3eWYEPk6ic+YAB9SmDdQ0Ramh8="
+                    "s2s_jwt_token": "s2s-NiFrCOshd9s/0TvW56gvPfiKTeWD/Y2IodgTgM9dmhrvcR8VT+muTNljBZCFzD3V8qMN6PPQa2KD3MHNZuLGa7Enteqe/lRbBAHVRyJIvR1Ye5w9TqOgjAPuLM/IPcUBWbSjE+7LvO2Oh0LYF1OvmDqhcHsTU8zsoAT3DssotsM="
                 }
             },
             "working_dir": "/workspace/",
@@ -4993,8 +4993,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5007,8 +5007,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5021,8 +5021,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5035,8 +5035,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5049,8 +5049,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5063,8 +5063,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5077,8 +5077,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5091,8 +5091,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5105,8 +5105,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5119,8 +5119,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5133,8 +5133,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5147,8 +5147,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5161,8 +5161,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -5177,8 +5177,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5191,8 +5191,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -5210,8 +5210,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5224,8 +5224,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5238,8 +5238,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -5254,8 +5254,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5268,8 +5268,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -5285,8 +5285,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5299,8 +5299,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5313,8 +5313,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5327,8 +5327,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5341,8 +5341,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5355,8 +5355,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5369,8 +5369,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5383,8 +5383,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5397,8 +5397,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5411,8 +5411,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5425,8 +5425,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5439,8 +5439,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5453,8 +5453,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -5469,8 +5469,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5483,8 +5483,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": true,
@@ -5502,8 +5502,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5516,8 +5516,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5530,8 +5530,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -5546,8 +5546,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -5560,8 +5560,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             }
@@ -5592,8 +5592,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5606,8 +5606,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5620,8 +5620,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5634,8 +5634,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5648,8 +5648,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5662,8 +5662,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5676,8 +5676,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5690,8 +5690,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5704,8 +5704,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5718,8 +5718,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5732,8 +5732,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5746,8 +5746,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5760,8 +5760,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -5776,8 +5776,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5790,8 +5790,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -5809,8 +5809,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5823,8 +5823,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5837,8 +5837,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -5853,8 +5853,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -5867,8 +5867,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -6289,7 +6289,7 @@
                     "role_name": "Alex",
                     "username": "",
                     "s2s_jwt_base_url": "http://prod-metagptx-grpc-1-3-3-2.metagpt.svc",
-                    "s2s_jwt_token": "s2s-Q6G6rejbZEncrsYlAT9iCM0l8ACHeBMW6LIb5uAasgzBMFoTYJK1/eexY+SMg0gczmj2SmHBqPSh+CDg7cJ2tGXt66gLt7oDMhpHeJbMa1LTEoT94UjKhU319mlGvVzGUYTpGxLsrFzCA6Zub3eWYEPk6ic+YAB9SmDdQ0Ramh8="
+                    "s2s_jwt_token": "s2s-NiFrCOshd9s/0TvW56gvPfiKTeWD/Y2IodgTgM9dmhrvcR8VT+muTNljBZCFzD3V8qMN6PPQa2KD3MHNZuLGa7Enteqe/lRbBAHVRyJIvR1Ye5w9TqOgjAPuLM/IPcUBWbSjE+7LvO2Oh0LYF1OvmDqhcHsTU8zsoAT3DssotsM="
                 }
             },
             "working_dir": "/workspace/shadcn-ui",
@@ -6367,8 +6367,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6381,8 +6381,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6395,8 +6395,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6409,8 +6409,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6423,8 +6423,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6437,8 +6437,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6451,8 +6451,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6465,8 +6465,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6479,8 +6479,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6493,8 +6493,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6507,8 +6507,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6521,8 +6521,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6535,8 +6535,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -6551,8 +6551,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6565,8 +6565,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -6584,8 +6584,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6598,8 +6598,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6612,8 +6612,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -6628,8 +6628,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6642,8 +6642,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -6659,8 +6659,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6673,8 +6673,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6687,8 +6687,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6701,8 +6701,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6715,8 +6715,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6729,8 +6729,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6743,8 +6743,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6757,8 +6757,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6771,8 +6771,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6785,8 +6785,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6799,8 +6799,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6813,8 +6813,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6827,8 +6827,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -6843,8 +6843,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6857,8 +6857,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": true,
@@ -6876,8 +6876,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6890,8 +6890,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6904,8 +6904,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {
                                     "use_encoded_images": false
@@ -6920,8 +6920,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             },
@@ -6934,8 +6934,8 @@
                                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                                 "sent_from": "",
                                 "send_to": [
-                                    "<all>",
-                                    "Mike"
+                                    "Mike",
+                                    "<all>"
                                 ],
                                 "metadata": {}
                             }
@@ -6966,8 +6966,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6980,8 +6980,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -6994,8 +6994,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7008,8 +7008,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7022,8 +7022,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7036,8 +7036,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7050,8 +7050,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7064,8 +7064,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7078,8 +7078,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7092,8 +7092,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7106,8 +7106,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7120,8 +7120,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7134,8 +7134,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -7150,8 +7150,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7164,8 +7164,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": true,
@@ -7183,8 +7183,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7197,8 +7197,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7211,8 +7211,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {
                                 "use_encoded_images": false
@@ -7227,8 +7227,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         },
@@ -7241,8 +7241,8 @@
                             "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                             "sent_from": "",
                             "send_to": [
-                                "<all>",
-                                "Mike"
+                                "Mike",
+                                "<all>"
                             ],
                             "metadata": {}
                         }
@@ -7266,8 +7266,8 @@
                 "max_react_loop": 50
             },
             "addresses": [
-                "David",
-                "metagpt.roles.di.data_analyst.DataAnalyst"
+                "metagpt.roles.di.data_analyst.DataAnalyst",
+                "David"
             ],
             "planner": {
                 "plan": {
@@ -7579,7 +7579,7 @@
                     "role_name": "David",
                     "username": "",
                     "s2s_jwt_base_url": "http://prod-metagptx-grpc-1-3-3-2.metagpt.svc",
-                    "s2s_jwt_token": "s2s-Q6G6rejbZEncrsYlAT9iCM0l8ACHeBMW6LIb5uAasgzBMFoTYJK1/eexY+SMg0gczmj2SmHBqPSh+CDg7cJ2tGXt66gLt7oDMhpHeJbMa1LTEoT94UjKhU319mlGvVzGUYTpGxLsrFzCA6Zub3eWYEPk6ic+YAB9SmDdQ0Ramh8="
+                    "s2s_jwt_token": "s2s-NiFrCOshd9s/0TvW56gvPfiKTeWD/Y2IodgTgM9dmhrvcR8VT+muTNljBZCFzD3V8qMN6PPQa2KD3MHNZuLGa7Enteqe/lRbBAHVRyJIvR1Ye5w9TqOgjAPuLM/IPcUBWbSjE+7LvO2Oh0LYF1OvmDqhcHsTU8zsoAT3DssotsM="
                 }
             },
             "working_dir": "/workspace/",
@@ -7691,8 +7691,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7705,8 +7705,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7719,8 +7719,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7733,8 +7733,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7747,8 +7747,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7761,8 +7761,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7775,8 +7775,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7789,8 +7789,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7803,8 +7803,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7817,8 +7817,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7831,8 +7831,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7845,8 +7845,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7859,8 +7859,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7873,8 +7873,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7887,8 +7887,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7901,8 +7901,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7915,8 +7915,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7929,8 +7929,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7943,8 +7943,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7957,8 +7957,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7971,8 +7971,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7985,8 +7985,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -7999,8 +7999,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8013,8 +8013,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8027,8 +8027,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": false
@@ -8043,8 +8043,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": false
@@ -8059,8 +8059,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8073,8 +8073,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8087,8 +8087,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": true,
@@ -8106,8 +8106,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": true,
@@ -8125,8 +8125,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8139,8 +8139,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8153,8 +8153,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8167,8 +8167,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8181,8 +8181,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": false
@@ -8197,8 +8197,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {
                     "use_encoded_images": false
@@ -8213,8 +8213,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8227,8 +8227,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8241,8 +8241,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             },
@@ -8255,8 +8255,8 @@
                 "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                 "sent_from": "",
                 "send_to": [
-                    "<all>",
-                    "Mike"
+                    "Mike",
+                    "<all>"
                 ],
                 "metadata": {}
             }
@@ -8272,8 +8272,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8286,8 +8286,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8300,8 +8300,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8314,8 +8314,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8328,8 +8328,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8342,8 +8342,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8356,8 +8356,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8370,8 +8370,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8384,8 +8384,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8398,8 +8398,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8412,8 +8412,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8426,8 +8426,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8440,8 +8440,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8454,8 +8454,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8468,8 +8468,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8482,8 +8482,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8496,8 +8496,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8510,8 +8510,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8524,8 +8524,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8538,8 +8538,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8552,8 +8552,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8566,8 +8566,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8580,8 +8580,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8594,8 +8594,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8608,8 +8608,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": false
@@ -8624,8 +8624,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": false
@@ -8640,8 +8640,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8654,8 +8654,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8668,8 +8668,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": true,
@@ -8687,8 +8687,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": true,
@@ -8706,8 +8706,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8720,8 +8720,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8734,8 +8734,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8748,8 +8748,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8762,8 +8762,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": false
@@ -8778,8 +8778,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {
                         "use_encoded_images": false
@@ -8794,8 +8794,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8808,8 +8808,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8822,8 +8822,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 },
@@ -8836,8 +8836,8 @@
                     "cause_by": "metagpt.actions.add_requirement.UserRequirement",
                     "sent_from": "",
                     "send_to": [
-                        "<all>",
-                        "Mike"
+                        "Mike",
+                        "<all>"
                     ],
                     "metadata": {}
                 }
