@@ -81,7 +81,7 @@ export default function HomePage() {
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-500/10 border border-blue-500/20 rounded-full mb-6">
             <Sparkles className="w-4 h-4 text-blue-400" />
-            <span className="text-sm text-blue-300 font-medium">Professional Web Design Agency</span>
+            <span className="text-sm text-blue-300 font-medium">MauriLabs</span>
           </div>
           
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white mb-5 leading-tight">
