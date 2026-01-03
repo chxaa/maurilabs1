@@ -1,10 +1,25 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, LogIn } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function Header() {
   const location = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [showAdmin, setShowAdmin] = useState(false);
+
+  useEffect(() => {
+    // Check if admin mode is enabled via URL parameter or localStorage
+    const urlParams = new URLSearchParams(window.location.search);
+    const adminParam = urlParams.get('admin');
+    const adminMode = localStorage.getItem('adminMode');
+    
+    if (adminParam === 'true') {
+      localStorage.setItem('adminMode', 'true');
+      setShowAdmin(true);
+    } else if (adminMode === 'true') {
+      setShowAdmin(true);
+    }
+  }, [location]);
 
   const navigation = [
     { name: 'Home', href: '/' },
@@ -45,13 +60,15 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
-            <Link
-              to="/admin"
-              className="ml-2 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
-            >
-              <LogIn className="w-4 h-4" />
-              Admin
-            </Link>
+            {showAdmin && (
+              <Link
+                to="/admin"
+                className="ml-2 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
+              >
+                <LogIn className="w-4 h-4" />
+                Admin
+              </Link>
+            )}
           </div>
 
           {/* Mobile menu button */}
@@ -80,14 +97,16 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
-            <Link
-              to="/admin"
-              className="block px-4 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              <LogIn className="w-4 h-4" />
-              Admin
-            </Link>
+            {showAdmin && (
+              <Link
+                to="/admin"
+                className="block px-4 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <LogIn className="w-4 h-4" />
+                Admin
+              </Link>
+            )}
           </div>
         )}
       </nav>
