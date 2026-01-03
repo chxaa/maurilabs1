@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="space-y-4">
             <Link to="/" className="flex items-center space-x-2">
               <img 
-                src="/workspace/uploads/32187082-6c05-4c6c-9a57-a36d5352f8bc.png" 
+                src="/images/maurilabs-logo.png" 
                 alt="MauriLabs Logo" 
                 className="h-10 w-auto object-contain"
               />
