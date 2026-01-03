@@ -8,10 +8,15 @@ import {
   Rocket, 
   ShoppingCart, 
   Wrench,
-  ArrowRight 
+  ArrowRight,
+  Plus,
+  Minus
 } from 'lucide-react';
+import { useState } from 'react';
 
 export default function ServicesPage() {
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
+
   const services = [
     {
       icon: Globe,
@@ -50,6 +55,45 @@ export default function ServicesPage() {
       image: 'https://mgx-backend-cdn.metadl.com/generate/images/433140/2026-01-01/c604010a-7e09-42d4-ba8b-4b07456e2afd.png',
     },
   ];
+
+  const faqs = [
+    {
+      question: 'How long does it take to build a website?',
+      answer: 'A basic website typically takes 1-2 weeks, while more complex projects with custom features can take 3-6 weeks. The timeline depends on the scope of your project, content readiness, and feedback cycles.'
+    },
+    {
+      question: 'What do I need to provide to get started?',
+      answer: 'We need your business information, logo, brand colors, content (text and images), and any specific requirements or preferences. If you don\'t have everything ready, we can help guide you through the process.'
+    },
+    {
+      question: 'Do you provide website hosting?',
+      answer: 'Yes, we offer reliable hosting solutions as part of our service. We can also work with your existing hosting provider if you prefer.'
+    },
+    {
+      question: 'Will my website be mobile-friendly?',
+      answer: 'Absolutely! All our websites are fully responsive and optimized for mobile devices, tablets, and desktops. Mobile-first design is our standard approach.'
+    },
+    {
+      question: 'Can I update the website content myself?',
+      answer: 'Yes, we can build your website with a user-friendly content management system (CMS) that allows you to easily update text, images, and other content without technical knowledge.'
+    },
+    {
+      question: 'Do you offer SEO services?',
+      answer: 'Yes, all our websites are built with SEO best practices. We include basic on-page SEO optimization. For advanced SEO strategies and ongoing optimization, we offer additional SEO services.'
+    },
+    {
+      question: 'What if I need changes after the website is launched?',
+      answer: 'We offer ongoing support and maintenance packages. Minor updates are typically included in the first month, and we\'re always available for additional changes or improvements.'
+    },
+    {
+      question: 'How much does a website cost?',
+      answer: 'Pricing varies based on your specific needs and requirements. Basic websites start from Rs 5,000, while more complex projects are custom-quoted. Check our Pricing page for detailed information.'
+    }
+  ];
+
+  const toggleFaq = (index: number) => {
+    setOpenFaq(openFaq === index ? null : index);
+  };
 
   return (
     <div className="min-h-screen bg-slate-950 pt-16">
@@ -103,8 +147,68 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* CTA Section - Compact */}
+      {/* FAQ Section */}
       <section className="py-12 md:py-16 bg-slate-900">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl md:text-4xl font-bold text-white mb-3 md:mb-4">
+              Frequently Asked Questions
+            </h2>
+            <p className="text-base md:text-lg text-slate-400">
+              Got questions? We've got answers. Find everything you need to know about our services.
+            </p>
+          </div>
+
+          <div className="space-y-3 md:space-y-4">
+            {faqs.map((faq, index) => (
+              <Card
+                key={index}
+                className="bg-slate-800 border-slate-700 hover:border-blue-500 transition-all duration-300"
+              >
+                <CardContent className="p-0">
+                  <button
+                    onClick={() => toggleFaq(index)}
+                    className="w-full text-left p-4 md:p-6 flex items-center justify-between gap-4"
+                  >
+                    <h3 className="text-base md:text-lg font-semibold text-white pr-4">
+                      {faq.question}
+                    </h3>
+                    <div className="flex-shrink-0">
+                      {openFaq === index ? (
+                        <Minus className="w-5 h-5 text-blue-400" />
+                      ) : (
+                        <Plus className="w-5 h-5 text-blue-400" />
+                      )}
+                    </div>
+                  </button>
+                  {openFaq === index && (
+                    <div className="px-4 md:px-6 pb-4 md:pb-6">
+                      <p className="text-sm md:text-base text-slate-400 leading-relaxed">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="mt-8 md:mt-12 text-center">
+            <p className="text-slate-400 mb-4">
+              Still have questions? We're here to help!
+            </p>
+            <Link to="/contact">
+              <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white">
+                Contact Us
+                <ArrowRight className="ml-2 w-4 h-4" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section - Compact */}
+      <section className="py-12 md:py-16 bg-slate-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4">
             Ready to Start Your Project?
