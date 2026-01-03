@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, LogIn } from 'lucide-react';
 import { useState } from 'react';
 
 export default function Header() {
@@ -45,6 +45,13 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
+            <Link
+              to="/admin"
+              className="ml-2 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
+            >
+              <LogIn className="w-4 h-4" />
+              Admin
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -73,6 +80,14 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
+            <Link
+              to="/admin"
+              className="block px-4 py-2 rounded-lg text-sm font-medium transition-colors text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-1"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <LogIn className="w-4 h-4" />
+              Admin
+            </Link>
           </div>
         )}
       </nav>
