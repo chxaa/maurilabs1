@@ -109,10 +109,10 @@ export default function ContactPage() {
                     <div>
                       <h3 className="text-lg font-semibold text-white mb-2">Email</h3>
                       <a
-                        href="mailto:chagen.moorghen01@gmail.com"
+                        href="mailto:contact@maurilabs.com"
                         className="text-slate-300 hover:text-blue-400 transition-colors break-all"
                       >
-                        chagen.moorghen01@gmail.com
+                        contact@maurilabs.com
                       </a>
                     </div>
                   </CardContent>
